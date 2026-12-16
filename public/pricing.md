@@ -20,4 +20,4 @@
 
 ## Free Lead Leak Check
 - Six free checks a team can run on its own CRM.
-- Page: https://gtm-engineer-portfolio-jade.vercel.app/digital-products/lead-leak-check
+- Page: https://gtm-engineer-website.vercel.app/digital-products/lead-leak-check

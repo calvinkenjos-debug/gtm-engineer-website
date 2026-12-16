@@ -6,7 +6,7 @@ export const siteConfig = {
   role: "GTM Engineer",
   shortBio:
     "Hands-on GTM systems engineering for lean B2B teams whose data, routing and revenue workflows have become hard to trust or operate.",
-  siteUrl: "https://gtm-engineer-portfolio-jade.vercel.app",
+  siteUrl: "https://gtm-engineer-website.vercel.app",
   email: "calvinkenjos@gmail.com",
   bookCallUrl: "https://cal.com/joseph-calvin-pzdzk2", // main profile; other booking links live in services.ts and personas.ts
   auditUrl: "https://cal.com/joseph-calvin-pzdzk2/audit",
