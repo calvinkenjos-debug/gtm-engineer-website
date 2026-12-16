@@ -1,8 +1,6 @@
-import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
 import { sampleAudit } from "@/content/sample-audit";
-import { bookingLink, siteConfig } from "@/lib/site-config";
 import { createPageMetadata } from "@/lib/page-metadata";
 
 export const metadata = createPageMetadata({
@@ -95,21 +93,6 @@ export default function SampleAuditPage() {
                 </div>
               ))}
             </dl>
-          </section>
-
-          <section id="sample-audit-cta" className="mt-16 rounded-card bg-ink p-6 text-dark-text md:p-10">
-            <h2 className="balance text-2xl font-medium tracking-tight md:text-3xl">Who is your Dave?</h2>
-            <p className="mt-3 max-w-[52ch] text-base leading-relaxed text-dark-text-secondary">
-              Bring one lead that went to the wrong person. We&apos;ll spend 30 minutes on it and decide what an audit should
-              cover.
-            </p>
-            <a
-              href={bookingLink(siteConfig.auditUrl, "sample-audit")}
-              className="mt-6 inline-flex items-center gap-2 rounded-button bg-accent px-5 py-3 text-sm font-medium text-accent-on transition-colors hover:bg-accent-hover"
-            >
-              {siteConfig.ctaLabel}
-              <ArrowUpRight size={16} weight="bold" aria-hidden />
-            </a>
           </section>
         </article>
       </main>

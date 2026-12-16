@@ -1,23 +1,16 @@
 // Single source of truth for identity, contact links, and site metadata.
-// Replace every PLACEHOLDER value before launch.
+// This is the hiring portfolio: shared by link, never indexed. The public
+// services site lives in the gtm-engineer-portfolio repo.
 
 export const siteConfig = {
   name: "Joseph Kenston Calvin",
   role: "GTM Engineer",
   shortBio:
-    "Hands-on GTM systems engineering for lean B2B teams whose data, routing and revenue workflows have become hard to trust or operate.",
-  siteUrl: "https://gtm-engineer-website.vercel.app",
+    "GTM engineer with 3+ years in B2B SaaS revenue operations: CRM architecture, lead enrichment, scoring, routing and workflow automation.",
+  siteUrl: "https://kenstoncalvin.vercel.app",
   email: "calvinkenjos@gmail.com",
-  bookCallUrl: "https://cal.com/joseph-calvin-pzdzk2", // main profile; other booking links live in services.ts and personas.ts
-  auditUrl: "https://cal.com/joseph-calvin-pzdzk2/audit",
   linkedinUrl: "https://www.linkedin.com/in/kenstoncalvin",
-  location: "India",
-  ctaLabel: "Book an audit",
+  location: "Chennai, India",
 } as const;
 
 export type SiteConfig = typeof siteConfig;
-
-/** Adds the placement to a booking link, so Cal.com shows which button was used. */
-export function bookingLink(url: string, placement: string) {
-  return `${url}?utm_source=site&utm_content=${placement}`;
-}

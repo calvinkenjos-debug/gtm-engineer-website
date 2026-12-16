@@ -4,21 +4,20 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { List, X } from "@phosphor-icons/react/dist/ssr";
-import { bookingLink, siteConfig } from "@/lib/site-config";
+import { siteConfig } from "@/lib/site-config";
 
 const sectionLinks = [
-  { href: "/#audit", label: "The audit" },
-  { href: "/#process", label: "How it works" },
-  { href: "/#faq", label: "FAQ" },
+  { href: "/#experience", label: "Experience" },
+  { href: "/#contact", label: "Contact" },
 ];
 
 // Pages of their own, set apart from the links that scroll the home page.
 const pageLinks = [
-  { href: "/services", label: "Services" },
   { href: "/grid-room", label: "Grid Room" },
   { href: "/tools", label: "Tools" },
-  { href: "/digital-products", label: "Digital Products" },
 ];
+
+const emailHref = `mailto:${siteConfig.email}`;
 
 export function Nav() {
   const [open, setOpen] = useState(false);
@@ -62,10 +61,10 @@ export function Nav() {
 
         <div className="hidden lg:block">
           <a
-            href={bookingLink(siteConfig.auditUrl, "nav")}
+            href={emailHref}
             className="inline-flex items-center rounded-button bg-ink px-4 py-2 text-sm font-medium text-canvas transition-colors hover:bg-accent"
           >
-            {siteConfig.ctaLabel}
+            Email me
           </a>
         </div>
 
@@ -107,10 +106,10 @@ export function Nav() {
             ))}
 
             <a
-              href={bookingLink(siteConfig.auditUrl, "nav")}
+              href={emailHref}
               className="mt-3 inline-flex w-fit items-center rounded-button bg-ink px-5 py-3 text-sm font-medium text-canvas"
             >
-              {siteConfig.ctaLabel}
+              Email me
             </a>
           </div>
         </nav>

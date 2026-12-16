@@ -4,8 +4,8 @@ import { Footer } from "@/components/Footer";
 import { Cta } from "@/components/Cta";
 import { ToolDirectory } from "@/components/ToolDirectory";
 import { toolCategories, directoryMeta } from "@/content/tools";
-import { bookingLink, siteConfig } from "@/lib/site-config";
 import { createPageMetadata } from "@/lib/page-metadata";
+import { siteConfig } from "@/lib/site-config";
 
 const total = toolCategories.reduce((n, c) => n + c.tools.length, 0);
 const lastReviewed = new Intl.DateTimeFormat("en-GB", {
@@ -50,14 +50,7 @@ export default function ToolsPage() {
                 </h1>
                 <p className="mt-4 max-w-[64ch] text-base leading-relaxed md:text-lg text-ink-secondary">
                   Open any tool to see where it fits, where it doesn&apos;t, which CRMs it connects to and where to check the
-                  price. If you&apos;d rather fix the tools you already have,{" "}
-                  <a
-                    href={bookingLink(siteConfig.auditUrl, "tools")}
-                    className="text-ink underline decoration-border-strong underline-offset-4 hover:decoration-accent"
-                  >
-                    book an audit
-                  </a>
-                  .
+                  price.
                 </p>
             </div>
             {/* Wrapped: Hairline's own display rule beats a hidden class on the figure. */}

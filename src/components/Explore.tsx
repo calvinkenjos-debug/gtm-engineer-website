@@ -2,7 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Play } from "@phosphor-icons/react/dist/ssr";
 import { grids } from "@/content/grids";
-import { leakChecks, products } from "@/content/products";
 import { stackLayers } from "@/content/stack";
 import { toolCategories } from "@/content/tools";
 import { ToolLogo } from "@/components/ToolLogo";
@@ -15,14 +14,14 @@ const videoCount = grids.filter((g) => g.video).length;
 const linkClass =
   "inline-flex items-center gap-2 py-3 text-sm font-medium text-ink underline decoration-border-strong underline-offset-4 transition-colors hover:decoration-accent";
 
-// Previews of the three pages behind the home page. The Grid Room leads
+// Previews of the work pages behind the home page. The Grid Room leads
 // because it is the only place a visitor can watch a real build.
 export function Explore() {
   return (
     <section id="explore" className="scroll-mt-16 border-t border-border py-20 md:py-28">
       <div className="mx-auto max-w-[1200px] px-6">
         <h2 className="balance max-w-[20ch] text-4xl font-medium leading-[1.08] tracking-tight text-ink md:text-5xl">
-          Look around before you book.
+          See how I build.
         </h2>
 
         <div className="mt-12 grid gap-12 lg:grid-cols-[1.35fr_1fr] lg:gap-16">
@@ -76,14 +75,13 @@ export function Explore() {
               </Link>
             </div>
             <div className="py-8">
-              <h3 className="text-2xl font-medium tracking-tight text-ink">Digital products</h3>
+              <h3 className="text-2xl font-medium tracking-tight text-ink">Sample audit</h3>
               <p className="mt-2 text-base leading-relaxed text-ink-secondary">
-                The first one is free: {leakChecks.length === 6 ? "six" : leakChecks.length} checks to run on your own CRM. It
-                starts with this one.
+                How I write up a CRM and lead routing review: six problems in order of urgency, the evidence for each, the fix,
+                and what to leave alone. The company is invented.
               </p>
-              <p className="mt-4 rounded-card bg-accent-soft px-4 py-3 text-base font-medium text-ink">{leakChecks[0].question}</p>
-              <Link href={`/digital-products/${products[0].slug}`} className={`mt-2 ${linkClass}`}>
-                Run the lead leak check
+              <Link href="/sample-audit" className={`mt-2 ${linkClass}`}>
+                Read the sample audit
                 <ArrowRight size={14} weight="bold" aria-hidden />
               </Link>
             </div>
