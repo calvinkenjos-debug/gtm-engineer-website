@@ -16,11 +16,14 @@ export interface Role {
   /** One line on what the job was, shown under the title. */
   summary: string;
   highlights: readonly string[];
+  /** Company mark in public/logos/mark/. Leave out when no official asset exists. */
+  logo?: string;
 }
 
 export const experience: readonly Role[] = [
   {
     company: "Finzly",
+    logo: "/logos/mark/finzly.png",
     title: "Revenue Operations Specialist",
     dates: "March 2025 to present",
     location: "Chennai",
@@ -36,6 +39,7 @@ export const experience: readonly Role[] = [
   },
   {
     company: "RandomWalk AI",
+    logo: "/logos/mark/randomwalk.jpg",
     title: "Client Partner",
     dates: "June 2023 to February 2025",
     location: "Chennai",
@@ -75,25 +79,37 @@ export const earlierRoles: readonly Role[] = [
   },
 ];
 
-export const toolsUsed = [
-  "HubSpot",
-  "n8n",
-  "Apollo",
-  "lemlist",
-  "Zapier",
-  "Looker Studio",
-  "Google Ads",
-  "LinkedIn Ads",
-  "APIs and webhooks",
-] as const;
+// `slug` keys into logo-manifest.json (rendered by ToolLogo). Entries without
+// a slug are not a brand and get a Phosphor icon instead.
+export const toolsUsed: readonly { name: string; slug?: string }[] = [
+  { name: "HubSpot", slug: "hubspot" },
+  { name: "n8n", slug: "n8n" },
+  { name: "Apollo", slug: "apollo" },
+  { name: "lemlist", slug: "lemlist" },
+  { name: "Zapier", slug: "zapier" },
+  { name: "Looker Studio", slug: "lookerstudio" },
+  { name: "Google Ads", slug: "googleads" },
+  { name: "LinkedIn Ads", slug: "linkedin" },
+  { name: "APIs and webhooks" },
+];
 
 export const education = [
-  { degree: "MBA", school: "SSN School of Management, Chennai", year: "2023" },
-  { degree: "B.E. Mechanical Engineering", school: "Easwari Engineering College, Chennai", year: "2021" },
+  { degree: "MBA", school: "SSN School of Management, Chennai", year: "2023", logo: "/logos/mark/ssn.png" },
+  {
+    degree: "B.E. Mechanical Engineering",
+    school: "Easwari Engineering College, Chennai",
+    year: "2021",
+    logo: "/logos/mark/easwari.png",
+  },
 ] as const;
 
 export const certifications = [
-  { name: "SQL for Data Science", issuer: "University of California, via Coursera", year: "2021" },
+  {
+    name: "SQL for Data Science",
+    issuer: "University of California, via Coursera",
+    year: "2021",
+    logo: "/logos/mark/coursera.svg",
+  },
 ] as const;
 
 export const contactCopy = {

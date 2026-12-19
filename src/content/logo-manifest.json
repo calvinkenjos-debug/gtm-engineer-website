@@ -514,5 +514,11 @@
   },
   "gamma": {
     "mark": "/logos/mark/gamma.svg"
+  },
+  "googleads": {
+    "mark": "/logos/mark/googleads.png"
+  },
+  "lookerstudio": {
+    "mark": "/logos/mark/lookerstudio.png"
   }
 }
